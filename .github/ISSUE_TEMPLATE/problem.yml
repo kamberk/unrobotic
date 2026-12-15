@@ -1,0 +1,16 @@
+name: Something does not work
+description: The skill or one of the two scripts
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what happened?
+      description: The request or the command, and the message you got.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: System and versions
+      placeholder: Windows 11, Node 22, Claude Code

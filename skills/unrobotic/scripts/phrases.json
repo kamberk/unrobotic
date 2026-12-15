@@ -1,0 +1,38 @@
+{
+  "en": {
+    "phrases": [
+      "seamless", "seamlessly", "elevate your", "unlock the", "unlock your", "unleash", "empower your", "empowering",
+      "leverage our", "leveraging", "cutting-edge", "cutting edge", "state-of-the-art", "next-generation", "next-level",
+      "game-changer", "game-changing", "supercharge", "revolutionize", "revolutionary", "transform your business",
+      "take your business to the next level", "one-stop shop", "in today's fast-paced", "in today's digital",
+      "in the ever-evolving", "ever-changing landscape", "digital landscape", "look no further", "we've got you covered",
+      "your trusted partner", "tailored solutions", "bespoke solutions", "innovative solutions", "comprehensive solutions",
+      "holistic approach", "passionate about", "committed to excellence", "unparalleled", "unmatched", "world-class",
+      "best-in-class", "delve into", "harness the power", "the power of", "reimagined", "redefine", "effortless",
+      "effortlessly", "robust solution", "it's important to note", "in conclusion", "at the end of the day",
+      "whether you're a", "rest assured", "stand out from the crowd", "stunning", "crafted with care", "crafted with love"
+    ],
+    "counted": [
+      "clients", "customers", "users", "projects", "companies", "businesses", "brands", "teams", "people", "reviews",
+      "downloads", "websites", "orders", "countries", "cities", "years", "experts", "members", "stores", "hours saved",
+      "days", "weeks", "months", "hours", "minutes"
+    ],
+    "since": ["since", "established", "founded in", "est."]
+  },
+  "sr": {
+    "phrases": [
+      "vrhunski", "vrhunska", "vrhunsko", "vrhunske", "inovativna rešenja", "inovativnih rešenja", "na viši nivo",
+      "na sledeći nivo", "sve na jednom mestu", "po meri vaših potreba", "prilagođeno vašim potrebama",
+      "otključajte", "oslobodite potencijal", "puni potencijal", "vaš pouzdan partner", "pouzdan partner",
+      "u današnjem digitalnom", "u današnje vreme", "digitalna transformacija", "revolucionarno", "bez premca",
+      "najsavremenije tehnologije", "tim stručnjaka", "sa strašću", "posvećeni izvrsnosti", "važno je napomenuti",
+      "bilo da ste", "izdvojite se iz mase", "neprevaziđen"
+    ],
+    "counted": [
+      "klijenata", "klijenta", "kupaca", "korisnika", "projekata", "projekta", "firmi", "firme", "kompanija",
+      "recenzija", "sajtova", "porudžbina", "godina iskustva", "gradova", "zemalja", "zadovoljnih",
+      "dana", "nedelja", "nedelje", "meseci", "meseca", "sati", "sata", "minuta", "godina", "godine"
+    ],
+    "since": ["od", "osnovana", "osnovan", "osnovano"]
+  }
+}

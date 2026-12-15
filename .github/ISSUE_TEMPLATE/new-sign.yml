@@ -1,0 +1,18 @@
+name: A new sign
+description: Something that gives a generated website away
+labels: [new sign]
+body:
+  - type: textarea
+    id: sign
+    attributes:
+      label: What is it?
+      description: One or two sentences, and a picture if you have one. Please leave out names of real companies.
+    validations:
+      required: true
+  - type: textarea
+    id: instead
+    attributes:
+      label: What should be there instead?
+      description: Every ban in unrobotic comes with a replacement.
+    validations:
+      required: true
