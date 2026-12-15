@@ -25,7 +25,7 @@ node <skill>/scripts/look.mjs <url> [--beside <old url>] [--out <temp folder>] [
 
 It opens the page as a phone with touch, scrolls through it, taps the menu and follows a link, sends the form empty and then filled, looks for sideways scroll from 320 to 1440px, and measures the load on a slowed phone. Form data is stopped in the browser and never reaches the server. If a field refuses the test value, such as a postcode, give it a real-looking one with `--fill postcode="LS6 1AB"`. Pictures go to the output folder. Keep that folder out of the repository.
 
-**No browser (exit code 3)?** Install `playwright-core` in a temporary folder, not in the project, and pass that folder with `--playwright`. It uses the Chrome or Edge on the machine. If nothing works, say in the report that the page was not looked at. Do not hand the job to the owner.
+**No browser (exit code 3)?** Install `playwright-core@1.61.1` in a temporary folder, not in the project, and pass that folder with `--playwright`. It uses the Chrome or Edge on the machine. If nothing works, say in the report that the page was not looked at. Do not hand the job to the owner.
 
 **Not covered by the script:** filters, tabs, galleries, cart, language switch, video, anything special on this page. Try these with a few lines of Playwright: tap it, check that something changed, take a picture. Photograph the longest and the last state too: the highest price, the longest name, the open panel. That is where a number breaks in two.
 

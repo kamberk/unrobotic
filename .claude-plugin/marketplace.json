@@ -1,0 +1,6 @@
+{
+  "name": "unrobotic",
+  "owner": { "name": "kamberk" },
+  "description": "One skill for websites that don't look or read like AI made them.",
+  "plugins": [{ "name": "unrobotic", "source": "./" }]
+}

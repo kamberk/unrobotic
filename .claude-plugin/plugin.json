@@ -1,0 +1,10 @@
+{
+  "name": "unrobotic",
+  "version": "1.0.1",
+  "description": "Websites that don't look or read like AI made them. Researches before it writes, invents no numbers, and checks the page on an emulated phone itself.",
+  "author": { "name": "kamberk", "url": "https://github.com/kamberk" },
+  "homepage": "https://github.com/kamberk/unrobotic",
+  "repository": "https://github.com/kamberk/unrobotic",
+  "license": "MIT",
+  "keywords": ["website", "web-design", "landing-page", "copywriting", "seo", "accessibility", "anti-slop"]
+}

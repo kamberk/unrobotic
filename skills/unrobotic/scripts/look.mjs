@@ -59,9 +59,9 @@ if (chromium)
   }
 if (!browser) {
   console.error(`No browser to look with. Set one up in a temporary folder and run this again:
-  npm install --prefix TMP playwright-core
+  npm install --prefix TMP playwright-core@1.61.1
   node look.mjs <url> --playwright TMP
-That uses the Chrome or Edge on this machine. With neither, run "npx playwright install chromium" first.`);
+That uses the Chrome or Edge on this machine. With neither, run "npx playwright@1.61.1 install chromium" first.`);
   process.exit(3);
 }
 
@@ -131,10 +131,20 @@ async function scrollThrough(page, name, size, perSheet, max) {
 const measure = () => {
   const seen = (e) => {
     const r = e.getBoundingClientRect(), c = getComputedStyle(e);
+    if (e.checkVisibility && !e.checkVisibility()) return false; // also catches a closed <details>
     return r.width > 1 && r.height > 1 && c.visibility !== 'hidden' && c.display !== 'none' && +c.opacity > 0.05 && !e.closest('[aria-hidden=true],[inert]');
   };
   const name = (e) => `${e.tagName.toLowerCase()} "${(e.innerText || e.getAttribute('aria-label') || e.name || '').replace(/\s+/g, ' ').trim().slice(0, 32)}"`;
-  const inText = (e) => e.tagName === 'A' && /^(P|LI|TD|DD|FIGCAPTION|BLOCKQUOTE)$/.test(e.parentElement?.tagName ?? '') && e.parentElement.innerText.trim().length > e.innerText.trim().length + 12;
+  // A link inside a sentence may be as small as its line (WCAG 2.5.8), whatever spans it is wrapped in.
+  const inText = (e) => {
+    if (e.tagName !== 'A' || getComputedStyle(e).display !== 'inline') return false;
+    let box = e.parentElement;
+    while (box && getComputedStyle(box).display.startsWith('inline')) box = box.parentElement;
+    if (!box) return false;
+    const beside = [...box.childNodes].map((n) => n.nodeType === 3 || (n.nodeType === 1 && getComputedStyle(n).display === 'inline') ? n.textContent : '').join(' ');
+    const links = [...box.querySelectorAll('a')].map((a) => a.textContent).join('');
+    return beside.replace(/\s+/g, '').length - links.replace(/\s+/g, '').length > 8;
+  };
   const small = [], tight = [];
   for (const e of document.querySelectorAll('a[href],button,input:not([type=hidden]),select,textarea,summary,[role=button]')) {
     if (!seen(e) || inText(e)) continue;

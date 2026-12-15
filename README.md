@@ -73,9 +73,15 @@ npx skills add kamberk/unrobotic
 
 **For all your projects:** add `-g`.
 
+**As a Claude Code plugin,** typed inside Claude Code:
+
+```text
+/plugin install unrobotic --marketplace kamberk/unrobotic
+```
+
 **Without npm:** copy the folder `skills/unrobotic` into `.claude/skills/` in your project, or into `~/.claude/skills/`.
 
-Claude picks the skill up by itself when you ask for a website, a redesign, website copy or a review. You can also call it with `/unrobotic`.
+Claude picks the skill up by itself when you ask for a website, a redesign, website copy or a review. You can also call it with `/unrobotic`, or `/unrobotic:unrobotic` if you installed the plugin.
 
 Try one of these:
 
@@ -101,6 +107,15 @@ The scripts need Node 18. `look.mjs` also needs Playwright and uses the Chrome o
 node skills/unrobotic/scripts/check.mjs https://example.com
 node skills/unrobotic/scripts/look.mjs https://example.com
 ```
+
+## What it runs on your computer
+
+- `check.mjs` reads the file or the address you give it and prints what it found.
+- `look.mjs` opens that address in a browser and saves pictures in the folder `unrobotic-shots`, or another one you name. Every form it fills in is stopped before it is sent.
+- If Playwright is missing, Claude installs `playwright-core` in a temporary folder, outside your project.
+- Claude searches the web for your trade and reads competitors' pages.
+
+The skill has no account, no key and no tracking, and it changes no Claude settings.
 
 ## Good to know
 
